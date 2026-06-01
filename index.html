@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Adekkkk Cantikk ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- AUDIO -->
+<audio id="bgMusic" loop>
+    <source src="https://files.catbox.moe/l3rsna.mp3" type="audio/mpeg">
+</audio>
+
+<!-- MUSIC BUTTON -->
+<div class="music-player" id="musicBtn">
+    <div class="disc"></div>
+</div>
+
+<!-- INTRO -->
+<section class="intro">
+
+    <img src="cover.jpg" class="cover">
+
+    <div class="overlay"></div>
+
+    <div class="intro-content">
+
+        <span class="date">
+            25 September 2022
+        </span>
+
+        <h1>
+            Adekkkk Cantikk ❤️
+        </h1>
+
+        <p>
+            Sebuah kenangan yang masih aku simpan.
+        </p>
+
+        <button id="openBtn">
+            Buka Kenangan
+        </button>
+
+    </div>
+
+</section>
+
+<!-- STORY -->
+<section class="story-page">
+
+    <div class="story-container">
+
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <img id="storyImage" src="foto1.jpg">
+
+        <div class="story-info">
+            <h2>i lovee</h2>
+        </div>
+
+        <button id="prevBtn" class="nav left">
+            ❮
+        </button>
+
+        <button id="nextBtn" class="nav right">
+            ❯
+        </button>
+
+    </div>
+
+</section>
+
+<!-- LETTER -->
+<section class="letter-section">
+
+    <div class="letter-card">
+
+        <span class="small-title">
+            Surat Untuk Kamu
+        </span>
+
+        <h2>
+            maaff Yaaa Sayanggg 💌
+        </h2>
+
+        <p id="typing"></p>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>
+        I Love You 💟
+    </h3>
+
+    <p>
+        Dari Apiss Untuk Adekkkk Cantikk
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+<head>
+...
+<style>
+/* tempel seluruh isi style.css di sini */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#080808;
+color:white;
+overflow-x:hidden;
+}
+
+/* INTRO */
+
+.intro{
+height:100vh;
+position:relative;
+overflow:hidden;
+}
+
+.cover{
+width:100%;
+height:100%;
+object-fit:cover;
+position:absolute;
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:
+linear-gradient(
+to top,
+#080808,
+rgba(0,0,0,.3),
+rgba(0,0,0,.2)
+);
+backdrop-filter:blur(2px);
+}
+
+.intro-content{
+position:absolute;
+left:50%;
+bottom:90px;
+transform:translateX(-50%);
+width:90%;
+max-width:700px;
+text-align:center;
+z-index:2;
+}
+
+.date{
+letter-spacing:4px;
+font-size:12px;
+opacity:.8;
+}
+
+.intro h1{
+margin-top:15px;
+font-size:58px;
+font-weight:700;
+}
+
+.intro p{
+margin-top:10px;
+opacity:.8;
+font-size:16px;
+}
+
+#openBtn{
+margin-top:30px;
+padding:14px 35px;
+border:none;
+border-radius:40px;
+font-size:15px;
+font-weight:600;
+cursor:pointer;
+background:white;
+color:black;
+}
+
+/* MUSIC */
+
+.music-player{
+  position:fixed;
+  bottom:15px;
+  right:15px;
+  z-index:999;
+  width:250px;
+}
+
+
+/* STORY */
+
+.story-page{
+padding:80px 20px;
+}
+
+.story-container{
+max-width:450px;
+margin:auto;
+position:relative;
+border-radius:30px;
+overflow:hidden;
+background:#111;
+box-shadow:
+0 0 40px rgba(255,255,255,.05);
+}
+
+.progress{
+width:100%;
+height:5px;
+background:rgba(255,255,255,.1);
+position:absolute;
+top:0;
+left:0;
+z-index:3;
+}
+
+.progress-bar{
+width:0%;
+height:100%;
+background:white;
+transition:.2s;
+}
+
+#storyImage{
+width:100%;
+height:700px;
+object-fit:cover;
+display:block;
+}
+
+.story-info{
+position:absolute;
+bottom:30px;
+left:20px;
+z-index:2;
+}
+
+.story-info h2{
+font-size:22px;
+}
+
+.nav{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+width:50px;
+height:50px;
+border:none;
+border-radius:50%;
+background:rgba(255,255,255,.1);
+color:white;
+font-size:20px;
+cursor:pointer;
+backdrop-filter:blur(10px);
+}
+
+.left{
+left:15px;
+}
+
+.right{
+right:15px;
+}
+
+/* LETTER */
+
+.letter-section{
+padding:100px 7%;
+}
+
+.letter-card{
+max-width:900px;
+margin:auto;
+background:
+rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+padding:45px;
+border-radius:30px;
+}
+
+.small-title{
+font-size:13px;
+letter-spacing:3px;
+opacity:.7;
+}
+
+.letter-card h2{
+margin-top:10px;
+margin-bottom:30px;
+font-size:34px;
+}
+
+#typing{
+line-height:2;
+font-size:17px;
+color:#e6e6e6;
+white-space:pre-line;
+}
+
+/* FOOTER */
+
+footer{
+padding:60px 20px;
+text-align:center;
+opacity:.7;
+}
+
+footer h3{
+font-size:28px;
+margin-bottom:10px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.intro h1{
+font-size:40px;
+}
+
+#storyImage{
+height:600px;
+}
+
+.letter-card{
+padding:25px;
+}
+
+.letter-card h2{
+font-size:28px;
+}
+
+</style>
+</head>
+
+<script>
+/* tempel seluruh isi script.js di sini */
+// =======================
+// MUSIK
+// =======================
+
+const music = document.getElementById("bgMusic");
+const musicBtn = document.getElementById("musicBtn");
+const disc = document.querySelector(".disc");
+
+let playing = false;
+
+musicBtn.addEventListener("click", () => {
+
+    if (playing) {
+        music.pause();
+        disc.classList.add("pause");
+        playing = false;
+    } else {
+        music.play();
+        disc.classList.remove("pause");
+        playing = true;
+    }
+
+});
+
+// =======================
+// BUKA KENANGAN
+// =======================
+
+const openBtn = document.getElementById("openBtn");
+
+openBtn.addEventListener("click", () => {
+
+    document.querySelector(".story-page")
+    .scrollIntoView({
+        behavior: "smooth"
+    });
+
+    if (!playing) {
+        music.play();
+        playing = true;
+    }
+
+});
+
+// =======================
+// FOTO STORY
+// =======================
+
+const photos = [
+
+"",
+"https://cdn.phototourl.com/free/2026-05-27-5808433a-4b94-4ba2-a621-7dfd243ef7a2.webp",
+"https://cdn.phototourl.com/free/2026-05-27-f73cc85a-3049-4156-bfac-efa1162aad03.jpg",
+"https://cdn.phototourl.com/free/2026-05-27-ea78b0de-dde5-4301-a950-62aa4fea0ece.jpg",
+"https://cdn.phototourl.com/free/2026-05-27-18c97907-789c-4cc2-9ac2-9af7d3ac7915.jpg",
+"https://cdn.phototourl.com/free/2026-05-27-71b1329c-fb66-4082-b1f6-179c6ce7fe7b.jpg",
+"https://cdn.phototourl.com/member/2026-05-27-76db9bb8-ea92-4b8f-ac97-a6bec325f28a.jpg",
+"https://cdn.phototourl.com/member/2026-05-27-7b842824-2cd8-4b8d-837e-50611cb6419f.jpg",
+"https://cdn.phototourl.com/member/2026-05-27-3a3cfd13-b189-42e7-b889-68f17e2d9ee3.webp",
+"https://cdn.phototourl.com/member/2026-05-27-1034bb90-2fb3-4410-a1e0-e8385402238c.jpg",
+"https://cdn.phototourl.com/member/2026-05-27-c8f3f7c2-53f3-4fb9-8bfb-63a46aae8844.jpg",
+"https://cdn.phototourl.com/free/2026-05-27-f73cc85a-3049-4156-bfac-efa1162aad03.jpg",
+"https://cdn.phototourl.com/free/2026-05-27-5808433a-4b94-4ba2-a621-7dfd243ef7a2.webp",
+"https://cdn.phototourl.com/free/2026-05-27-951d2859-dee2-46af-81a0-ab6a13889eb8.jpg",
+"https://cdn.phototourl.com/free/2026-05-27-683b95c6-76ff-4ec9-b919-1e55a5700c01.jpg"
+
+];
+
+let current = 0;
+
+const storyImage =
+document.getElementById("storyImage");
+
+const progressBar =
+document.getElementById("progressBar");
+
+function updateStory(){
+
+    storyImage.src = photos[current];
+
+    let percent =
+    ((current + 1) / photos.length) * 100;
+
+    progressBar.style.width =
+    percent + "%";
+
+}
+
+document
+.getElementById("nextBtn")
+.addEventListener("click",()=>{
+
+    current++;
+
+    if(current >= photos.length){
+        current = 0;
+    }
+
+    updateStory();
+
+});
+
+document
+.getElementById("prevBtn")
+.addEventListener("click",()=>{
+
+    current--;
+
+    if(current < 0){
+        current = photos.length - 1;
+    }
+
+    updateStory();
+
+});
+
+// AUTO STORY
+
+setInterval(()=>{
+
+    current++;
+
+    if(current >= photos.length){
+        current = 0;
+    }
+
+    updateStory();
+
+},5000);
+
+// =======================
+// SURAT KETIK
+// =======================
+
+const surat = `
+
+sayaangggkuu cintakuuu maafinn apissss yaaaa karnaa apisss udahh gaasopann dan keterlaluann bangttt bercandannyaa apisss tauuu apisss tuu salahh bangett gaa aadaa adapp nyaaa.
+
+padahalll mama kamuu udahh baikk samaa apissss baikk bangett malahhh tapiii apissss malahh kek gituuu.
+
+besok besokk apisss gabakall pernahh kek gituu lagii kokk.
+
+apisss harusnyaa seblum apaa aapaa mikirrr duluuu bukann langsungg ngomongg ajaaa.
+
+apissss mintaaaa maafff yaaa sayaanggg mintaa maaaff ygg sebesarr besarrrnyaaaa.
+
+gabakall ngulangiinyaaa lagii.
+
+mungkinn apisss sakitt nii karnaaa karmaa mungkinn heehe.
+
+maaff yaaaaa syaanggg.
+
+maaff jugaaa yaaaa buatt mama kamuuu.
+
+maafff sayangggg.
+
+i lovee youuu 💟💟
+
+`;
+
+const typing =
+document.getElementById("typing");
+
+let i = 0;
+
+function typeLetter(){
+
+    if(i < surat.length){
+
+        typing.innerHTML +=
+        surat.charAt(i);
+
+        i++;
+
+        setTimeout(
+            typeLetter,
+            35
+        );
+
+    }
+
+}
+
+// =======================
+// ANIMASI MASUK
+// =======================
+
+window.addEventListener("load",()=>{
+
+    document.body.style.opacity = "0";
+
+    setTimeout(()=>{
+
+        document.body.style.transition =
+        "1.5s";
+
+        document.body.style.opacity =
+        "1";
+
+    },100);
+
+    updateStory();
+
+    setTimeout(()=>{
+        typeLetter();
+    },1500);
+
+});
+
+// =======================
+// EFEK PARALLAX COVER
+// =======================
+
+window.addEventListener("scroll",()=>{
+
+    const cover =
+    document.querySelector(".cover");
+
+    const value =
+    window.scrollY * 0.3;
+
+    cover.style.transform =
+    `scale(1.1) translateY(${value}px)`;
+
+});
+
+// =======================
+// KLIK FOTO FULLSCREEN
+// =======================
+
+storyImage.addEventListener("click",()=>{
+
+    if(storyImage.requestFullscreen){
+
+        storyImage.requestFullscreen();
+
+    }
+
+});
+</script>
+</body>
